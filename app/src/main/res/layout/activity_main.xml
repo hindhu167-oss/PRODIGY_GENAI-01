@@ -53,7 +53,7 @@
 
             <Button android:id="@+id/b7" android:text="7" style="@style/CalcButton"/>
             <Button android:id="@+id/b8" android:text="8" style="@style/CalcButton"/>
-            <Button android:id="@+id/b9" android:text="9" style="@style/CalcButton"/>
+
             <Button android:id="@+id/minus" android:text="−" style="@style/CalcButton"/>
         </LinearLayout>
 
@@ -66,6 +66,11 @@
             <Button android:id="@+id/b5" android:text="5" style="@style/CalcButton"/>
             <Button android:id="@+id/b6" android:text="6" style="@style/CalcButton"/>
             <Button android:id="@+id/plus" android:text="+" style="@style/CalcButton"/>
+
+            <Button
+                android:id="@+id/b9"
+                style="@style/CalcButton"
+                android:text="9" />
         </LinearLayout>
 
         <LinearLayout
